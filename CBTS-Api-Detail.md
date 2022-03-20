@@ -1,4 +1,3 @@
-### CBTS API Detail
 #### 1. Create Branch Bank
 `POST /bank/`
 
